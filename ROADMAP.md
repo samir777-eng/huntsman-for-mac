@@ -28,7 +28,7 @@ priority: 2
 - [x] Download link in the README's top links (2026-11-24, #15)   [S]
 
 ## Phase: Real-world verification   [now]
-- [ ] Windows installer and app on a real PC with a Huntsman (wizard, SmartScreen, WebView2 install, upgrade, uninstall)   [L]
+- [ ] Windows installer and app on a real PC with a Huntsman (wizard, SmartScreen, WebView2 install, upgrade, uninstall)   [L] [blocked: Samir]
 - [ ] Gatekeeper Open Anyway route for the pkg
 - [ ] macOS permission names for the lighting service (Microphone, Input Monitoring)
 - [ ] Lighting restore at logout and shutdown, KeepAlive restart after a crash
